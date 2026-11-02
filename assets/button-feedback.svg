@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="48" viewBox="0 0 176 48" role="img" aria-label="REPORT ISSUE">
+  <rect x=".75" y=".75" width="174.5" height="46.5" rx="11" fill="#1C1933" stroke="#695A95" stroke-width="1.5"/>
+  <g transform="translate(20 14)" fill="none" stroke="#E0D8FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2h14v12H8l-5 4v-4H2zM6 6h6m-6 4h4"/></g>
+  <text x="53" y="29" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#E0D8FF">REPORT ISSUE</text>
+  </svg>
