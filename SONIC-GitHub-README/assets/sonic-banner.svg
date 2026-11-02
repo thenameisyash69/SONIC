@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title desc">
+<title id="title">SONIC - Your voice. Your phone. Your language.</title>
+<desc id="desc">A navy, cyan and violet banner for the SONIC Android voice assistant. A luminous voice waveform floats inside an orbital sphere.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1"><stop stop-color="#0B1425"/><stop offset=".5" stop-color="#080E1C"/><stop offset="1" stop-color="#10132A"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#178FBD" stop-opacity=".37"/><stop offset=".55" stop-color="#145998" stop-opacity=".15"/><stop offset="1" stop-color="#07111F" stop-opacity="0"/></radialGradient>
+  <radialGradient id="violet"><stop stop-color="#8267D9" stop-opacity=".24"/><stop offset="1" stop-color="#8267D9" stop-opacity="0"/></radialGradient>
+  <radialGradient id="orb" cx=".36" cy=".25" r=".84"><stop stop-color="#184969"/><stop offset=".38" stop-color="#102C4A"/><stop offset=".77" stop-color="#0C1933"/><stop offset="1" stop-color="#30345C"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#AEFFF0"/><stop offset=".28" stop-color="#42D6E7"/><stop offset=".69" stop-color="#4E83E0"/><stop offset="1" stop-color="#B9A6FF"/></linearGradient>
+  <linearGradient id="wordmark" x1="0" x2=".85" y1="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#DDEBF5"/></linearGradient>
+  <linearGradient id="voice" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C0FFF1"/><stop offset=".52" stop-color="#58D9EA"/><stop offset="1" stop-color="#A89AFF"/></linearGradient>
+  <linearGradient id="leftveil"><stop stop-color="#0B1425"/><stop offset=".68" stop-color="#0B1425" stop-opacity=".8"/><stop offset="1" stop-color="#0B1425" stop-opacity="0"/></linearGradient>
+  <filter id="glow" x="-.8" y="-.8" width="2.6" height="2.6"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="softGlow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="frame"><rect width="1440" height="520" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1440" height="520" fill="url(#background)"/>
+  <g stroke="#9DD9ED" stroke-width="1" opacity=".045"><path d="M0 0V520"/><path d="M72 0V520"/><path d="M144 0V520"/><path d="M216 0V520"/><path d="M288 0V520"/><path d="M360 0V520"/><path d="M432 0V520"/><path d="M504 0V520"/><path d="M576 0V520"/><path d="M648 0V520"/><path d="M720 0V520"/><path d="M792 0V520"/><path d="M864 0V520"/><path d="M936 0V520"/><path d="M1008 0V520"/><path d="M1080 0V520"/><path d="M1152 0V520"/><path d="M1224 0V520"/><path d="M1296 0V520"/><path d="M1368 0V520"/><path d="M1440 0V520"/><path d="M0 0H1440"/><path d="M0 65H1440"/><path d="M0 130H1440"/><path d="M0 195H1440"/><path d="M0 260H1440"/><path d="M0 325H1440"/><path d="M0 390H1440"/><path d="M0 455H1440"/><path d="M0 520H1440"/></g>
+  <ellipse cx="1120" cy="253" rx="440" ry="354" fill="url(#halo)"/>
+  <ellipse cx="1320" cy="69" rx="350" ry="276" fill="url(#violet)"/>
+  <g fill="none" stroke="#63A4E2" stroke-width="1" opacity=".13"><path d="M790 452C990 389 1245 498 1440 390"/><path d="M790 461C990 401 1245 490 1440 402"/><path d="M790 470C990 413 1245 482 1440 414"/><path d="M790 479C990 425 1245 474 1440 426"/><path d="M790 488C990 437 1245 466 1440 438"/><path d="M790 497C990 449 1245 458 1440 450"/><path d="M790 506C990 461 1245 450 1440 462"/><path d="M790 515C990 473 1245 442 1440 474"/><path d="M790 524C990 485 1245 434 1440 486"/></g>
+  <rect width="855" height="520" fill="url(#leftveil)"/>
+  <g fill="none" stroke="#5C91BD" stroke-width="1">
+    <circle cx="1109" cy="253" r="204" opacity=".22"/>
+    <circle cx="1109" cy="253" r="224" opacity=".13" stroke-dasharray="3 12"/>
+    <ellipse cx="1109" cy="253" rx="249" ry="84" transform="rotate(-25 1109 253)" opacity=".42"/>
+    <ellipse cx="1109" cy="253" rx="224" ry="70" transform="rotate(41 1109 253)" opacity=".19"/>
+  </g>
+  <circle cx="1109" cy="253" r="150" fill="none" stroke="#51D8EB" stroke-width="8" opacity=".34" filter="url(#glow)"/>
+  <circle cx="1109" cy="253" r="149" fill="url(#orb)" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="1109" cy="253" r="137" fill="none" stroke="#67BAE1" stroke-width=".8" opacity=".26"/>
+  <path d="M999 174C1041 109 1158 106 1216 174" fill="none" stroke="#C5FFF6" stroke-width="3" opacity=".36"/>
+  <path d="M987 332C1051 402 1157 408 1219 334" fill="none" stroke="#AB9DFF" stroke-width="3" opacity=".35"/>
+  <g filter="url(#softGlow)" opacity=".33"><rect x="1020" y="234" width="10" height="38" rx="5" fill="url(#voice)"/><rect x="1048" y="218" width="10" height="70" rx="5" fill="url(#voice)"/><rect x="1076" y="200.5" width="10" height="105" rx="5" fill="url(#voice)"/><rect x="1104" y="180" width="10" height="146" rx="5" fill="url(#voice)"/><rect x="1132" y="200" width="10" height="106" rx="5" fill="url(#voice)"/><rect x="1160" y="218" width="10" height="70" rx="5" fill="url(#voice)"/><rect x="1188" y="234" width="10" height="38" rx="5" fill="url(#voice)"/></g>
+  <rect x="1020" y="234" width="10" height="38" rx="5" fill="url(#voice)"/><rect x="1048" y="218" width="10" height="70" rx="5" fill="url(#voice)"/><rect x="1076" y="200.5" width="10" height="105" rx="5" fill="url(#voice)"/><rect x="1104" y="180" width="10" height="146" rx="5" fill="url(#voice)"/><rect x="1132" y="200" width="10" height="106" rx="5" fill="url(#voice)"/><rect x="1160" y="218" width="10" height="70" rx="5" fill="url(#voice)"/><rect x="1188" y="234" width="10" height="38" rx="5" fill="url(#voice)"/>
+  <circle cx="1290" cy="154" r="6" fill="#9AF0E7"/>
+  <circle cx="1290" cy="154" r="13" fill="none" stroke="#9AF0E7" opacity=".19"/>
+  <circle cx="932" cy="368" r="4" fill="#A59CFF"/>
+  <circle cx="1216" cy="433" r="3" fill="#6FCDEB" opacity=".8"/>
+  <path d="M862 102h18m-9-9v18M1352 327h14m-7-7v14" stroke="#8ABBD6" stroke-width="1.3" opacity=".35"/>
+  <rect x="82" y="60" width="192" height="30" rx="15" fill="#123043" stroke="#275467"/>
+  <circle cx="99" cy="75" r="3.5" fill="#80EACF"/>
+  <text x="112" y="79" fill="#BCF4EC" font-size="11" letter-spacing="2" font-weight="700">ANDROID ASSISTANT</text>
+  <text x="74" y="214" fill="url(#wordmark)" font-size="116" letter-spacing="13" font-weight="700">SONIC</text>
+  <text x="82" y="278" fill="#DAE9F6" font-size="31" font-weight="400">Your voice. Your phone.</text>
+  <text x="82" y="318" fill="#7FE5DE" font-size="31" font-weight="400">Your language.</text>
+  <text x="82" y="372" fill="#9CB2C9" font-size="17.5">Voice control, AI conversations and Roman-letter messages.</text>
+  <g><rect x="82" y="418" width="105" height="31" rx="8" fill="#0E2032" stroke="#294158"/><text x="134.5" y="438" text-anchor="middle" font-size="10.5" letter-spacing="1.1" fill="#B9D3E9">VERSION 1.0</text></g><g><rect x="197" y="418" width="128" height="31" rx="8" fill="#0E2032" stroke="#294158"/><text x="261" y="438" text-anchor="middle" font-size="10.5" letter-spacing="1.1" fill="#B9D3E9">ANDROID 8.0+</text></g><g><rect x="335" y="418" width="128" height="31" rx="8" fill="#0E2032" stroke="#294158"/><text x="399" y="438" text-anchor="middle" font-size="10.5" letter-spacing="1.1" fill="#B9D3E9">GEMINI LIVE</text></g><g><rect x="473" y="418" width="130" height="31" rx="8" fill="#0E2032" stroke="#294158"/><text x="538" y="438" text-anchor="middle" font-size="10.5" letter-spacing="1.1" fill="#B9D3E9">ROMAN TEXT</text></g>
+  <path d="M82 489H1358" stroke="#253247"/>
+  <text x="82" y="508" fill="#738AA4" font-size="9.5" letter-spacing="2">SPEAK NATURALLY. STAY IN CONTROL.</text>
+  <text x="1358" y="508" text-anchor="end" fill="#738AA4" font-size="9.5" letter-spacing="2">SONIC / ANDROID</text>
+</g>
+<rect x=".5" y=".5" width="1439" height="519" rx="25.5" fill="none" stroke="#2A384E"/>
+</svg>
